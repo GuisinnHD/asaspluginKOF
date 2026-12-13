@@ -1,0 +1,28 @@
+# Valores copiados do Flight do EnchantsSquared 2.5.20.
+
+# Nome mostrado na lore. %lv_roman% vira I, II, III...
+enchant_name: '&7Asas %lv_roman%'
+max_level: 3
+
+# Se flight_duration_base for 0, o voo nunca acaba (so gasta durabilidade).
+# Duracao do voo em ms = base + (nivel - 1) * lv   ->  5s / 10s / 15s
+flight_duration_base: 5000
+flight_duration_lv: 5000
+
+# Recarga no chao, em ms a cada 0,5 s = regeneration_base + (nivel - 1) * lv  ->  1x / 1,5x / 2x
+regeneration_base: 500
+regeneration_lv: 250
+
+# Queda lenta quando o combustivel acaba, em ticks (20 = 1 s). 0 desliga.
+slowfall_duration: 200
+
+# Durabilidade perdida em media a cada 0,5 s de voo (Inquebravel reduz).
+durability_decay: 1.0
+
+bossbar:
+  enabled: true
+  title: '&cFuel'
+  # Cores: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  color: RED
+  # Estilos: PROGRESS, NOTCHED_6, NOTCHED_10, NOTCHED_12, NOTCHED_20
+  style: NOTCHED_6

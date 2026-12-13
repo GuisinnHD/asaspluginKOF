@@ -1,0 +1,13 @@
+name: Asas
+version: '1.0.0'
+main: br.survival.asas.AsasPlugin
+api-version: '26.3'
+description: Encantamento Asas - voo temporario nas botas (copia do Flight do EnchantsSquared)
+commands:
+  asas:
+    description: Comandos do encantamento Asas
+    usage: /asas <give|enchant|reload>
+permissions:
+  asas.admin:
+    default: op
+    description: Usar /asas give, enchant e reload
